@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Entre nós, com amor</title>
+<meta name="theme-color" content="#E3EEF8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<!-- Só esconde as etapas se o JavaScript estiver funcionando -->
+<script>document.documentElement.className = 'js';</script>
+</head>
+<body data-theme="day">
+
+<div id="sky" aria-hidden="true"></div>
+<div id="hearts" aria-hidden="true"></div>
+
+<button id="sound" class="sound" type="button" aria-pressed="false" aria-label="Ligar música de fundo">♪</button>
+
+<main>
+  <!-- ETAPA 1 -->
+  <section class="step active" id="s1" aria-labelledby="t1">
+    <div class="wrap center">
+      <p class="script big">Oi, minha pretinha...</p>
+      <h1 id="t1" tabindex="-1">Entre nós, com amor.</h1>
+      <p class="lead">Preparei um cantinho especial. Não é algo que se possa tocar, mas espero que você consiga sentir cada pedacinho dele.</p>
+      <button class="btn" type="button" data-go="2">Descobrir minha surpresa</button>
+    </div>
+  </section>
+
+  <!-- ETAPA 2 -->
+  <section class="step" id="s2" aria-labelledby="t2">
+    <div class="wrap center">
+      <h2 id="t2" tabindex="-1">Se eu pudesse te descrever...</h2>
+      <article class="card letter" id="letter" aria-label="Carta">
+        <div id="letterText"></div>
+      </article>
+      <p class="hint" id="letterHint">Toque na carta para mostrar o texto inteiro.</p>
+      <button class="btn" type="button" data-go="3">Continuar</button>
+    </div>
+  </section>
+
+  <!-- ETAPA 3 -->
+  <section class="step" id="s3" aria-labelledby="t3">
+    <div class="wrap center">
+      <h2 id="t3" tabindex="-1">Coisas que merecem ser lembradas.</h2>
+      <p class="hint">Toque em cada cartão para abrir.</p>
+      <div class="cards" id="cards"></div>
+      <button class="btn" type="button" data-go="4">Continuar</button>
+    </div>
+  </section>
+
+  <!-- ETAPA 4 -->
+  <section class="step" id="s4" aria-labelledby="t4">
+    <div class="wrap center">
+      <h2 id="t4" tabindex="-1">Entre tantas coisas bonitas, existe você.</h2>
+      <div class="skybox">
+        <button class="moon" id="moon" type="button" aria-label="Tocar na lua"></button>
+        <div id="stars"></div>
+      </div>
+      <p class="skymsg" id="skyMsg" aria-live="polite">Toque na lua e nas estrelas.</p>
+      <button class="btn" type="button" data-go="5">Continuar</button>
+    </div>
+  </section>
+
+  <!-- ETAPA 5 -->
+  <section class="step" id="s5" aria-labelledby="t5">
+    <div class="wrap center">
+      <h2 id="t5" tabindex="-1">Uma última coisa...</h2>
+      <button class="env" id="env" type="button" aria-label="Abrir a carta final">
+        <span class="eback"></span>
+        <span class="paper"></span>
+        <span class="eflap"></span>
+        <span class="efront"></span>
+        <span class="seal">♥</span>
+      </button>
+      <p class="hint" id="envHint">Toque no envelope para abrir.</p>
+      <article class="card letter final" id="finalLetter" hidden aria-label="Carta final">
+        <div id="finalText"></div>
+      </article>
+      <p class="script big closing" id="closing" hidden>Um cantinho nosso, para você voltar quando quiser.</p>
+      <button class="btn ghost" id="restart" type="button" hidden>Reviver do começo</button>
+    </div>
+  </section>
+</main>
+
+<script src="js/main.js"></script>
+</body>
+</html>
